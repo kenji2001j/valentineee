@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+}
+
+.title {
+    color: #d63031;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#btn-yes {
+    background-color: #ff7675;
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 118, 117, 0.4);
+}
+
+#btn-no {
+    background-color: #fab1a0;
+    color: white;
+    position: relative;
+}
+
+.hidden {
+    display: none;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: float 3s ease-in-out infinite;
+    max-width: 400px;
+}
+
+.heart-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+
+
+.floating-text {
+    position: absolute;
+    bottom: -50px; 
+    color: rgba(214, 48, 49, 0.6); 
+    font-size: 1.2rem;
+    font-weight: bold;
+    pointer-events: none; 
+    z-index: -1; 
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(20deg);
+        opacity: 0;
+    }
+}
+
+#btn-next {
+    margin-top: 20px;
+    background-color: #d63031;
+    color: white;
+    display: inline-block; 
+}
+
+#typewriter-text {
+    line-height: 1.6;
+    font-style: italic;
+    color: #444;
+}
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: float 3s ease-in-out infinite;
+    
+   
+    max-width: 90%;      
+    max-height: 80vh;    
+    overflow-y: auto;    
+    position: relative;
+    z-index: 10;
+}
+
+.card::-webkit-scrollbar {
+    width: 8px;
+}
+
+.card::-webkit-scrollbar-thumb {
+    background: #ffafbd;
+    border-radius: 10px;
+}
+
+.card::-webkit-scrollbar-track {
+    background: transparent;
+}
